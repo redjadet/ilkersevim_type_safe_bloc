@@ -2,7 +2,7 @@ name: ilkersevim_type_safe_bloc
 description: >-
   Reduce flutter_bloc boilerplate with compile-time-safe context access and
   typed selector, builder, listener, and consumer widgets.
-version: 0.1.5
+version: 0.1.6
 repository: https://github.com/redjadet/ilkersevim_type_safe_bloc
 homepage: https://github.com/redjadet/ilkersevim_type_safe_bloc
 issue_tracker: https://github.com/redjadet/ilkersevim_type_safe_bloc/issues
@@ -25,6 +25,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
+  material_ui: ^1.13.0
 
 flutter:
   uses-material-design: true
