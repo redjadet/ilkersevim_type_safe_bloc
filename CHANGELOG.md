@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.6
+
+- Migrate example and tests off deprecated `package:flutter/material.dart` to
+  `package:material_ui/material_ui.dart` for Flutter 3.50.
+- No API changes.
+
 ## 0.1.5
 
 - Raise minimum SDK to Dart `>=3.13.0`.
